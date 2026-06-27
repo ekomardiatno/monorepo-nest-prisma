@@ -1,0 +1,17 @@
+{
+  "name": "monorepo-nestjs",
+  "private": true,
+  "scripts": {
+    "dev:admin": "pnpm --filter admin-service start:dev",
+    "dev:user": "pnpm --filter user-service start:dev"
+  },
+	"dependencies": {
+		"@nestjs/common": "^11.1.17",
+		"@nestjs/core": "^11.1.17",
+		"@types/node": "^25.5.0",
+		"reflect-metadata": "^0.2.2",
+		"rxjs": "^7.8.2",
+		"ts-node": "^10.9.2",
+		"typescript": "^6.0.2"
+	}
+}
